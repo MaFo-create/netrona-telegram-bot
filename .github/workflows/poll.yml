@@ -1,3 +1,4 @@
+# Poll Netrona every 15 minutes and on manual dispatch.
 name: Poll Netrona
 
 on:
